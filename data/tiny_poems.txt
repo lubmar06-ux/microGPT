@@ -1,0 +1,79 @@
+<PROMPT>moon</PROMPT>
+<RESPONSE>
+Moonlight sleeps on silver stone,
+Night winds whisper all alone,
+Stars are holes in heaven's seam,
+Dawn will wake the broken dream.
+</RESPONSE>
+
+<PROMPT>fire</PROMPT>
+<RESPONSE>
+Fire bites the winter air,
+Gold sparks climb without a care,
+Ashes dance where shadows turn,
+Cold hearts learn how bright things burn.
+</RESPONSE>
+
+<PROMPT>sea</PROMPT>
+<RESPONSE>
+Sea foam writes on blackened sand,
+Tides erase the trembling land,
+Every shell repeats the deep,
+Every wave forgets to sleep.
+</RESPONSE>
+
+<PROMPT>rust</PROMPT>
+<RESPONSE>
+Rust remembers every rain,
+Iron bones and orange stain,
+Old machines begin to sigh,
+Gears dream red beneath the sky.
+</RESPONSE>
+
+<PROMPT>station</PROMPT>
+<RESPONSE>
+Station lights in orbit hum,
+Metal prayers and engines drum,
+Silent workers count the cost,
+Profit smiles when souls are lost.
+</RESPONSE>
+
+<PROMPT>void</PROMPT>
+<RESPONSE>
+Void is not an empty room,
+Void is velvet, teeth, and bloom,
+Call its name and hear it grin,
+Something answers from within.
+</RESPONSE>
+
+<PROMPT>coin</PROMPT>
+<RESPONSE>
+Coin flips bright in candle smoke,
+Fortune laughs before it spoke,
+Heads for kings and tails for thieves,
+Both are lies the table believes.
+</RESPONSE>
+
+<PROMPT>clock</PROMPT>
+<RESPONSE>
+Clock hands crawl through dust and wine,
+Eating seconds, drawing line,
+Every tick becomes a door,
+Every tock demands one more.
+</RESPONSE>
+
+<PROMPT>rat king</PROMPT>
+<RESPONSE>
+Rat king wears a paper crown,
+Rules the crumbs beneath the town,
+Every law is cheese and string,
+Every pipe repeats the king.
+</RESPONSE>
+
+<PROMPT>black sun</PROMPT>
+<RESPONSE>
+Black sun burns without a flame,
+Calls the shadows by their name,
+Morning kneels and loses face,
+Night inherits every place.
+</RESPONSE>

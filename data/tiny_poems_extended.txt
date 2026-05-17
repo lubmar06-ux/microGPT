@@ -1,0 +1,479 @@
+<PROMPT>moon</PROMPT>
+<RESPONSE>
+Moonlight taps on broken glass
+Silver dust forgets the street
+Night birds count the sleeping roofs
+Dawn arrives on quiet feet
+</RESPONSE>
+
+<PROMPT>fire</PROMPT>
+<RESPONSE>
+Fire chews the winter wire
+Sparks escape the iron mouth
+Ash remembers every name
+Smoke goes wandering toward the south
+</RESPONSE>
+
+<PROMPT>sea</PROMPT>
+<RESPONSE>
+Sea foam writes on midnight sand
+Tides return with salt and bells
+Shells repeat the old command
+Deep below, the black reef dwells
+</RESPONSE>
+
+<PROMPT>rust</PROMPT>
+<RESPONSE>
+Rust blooms red on factory bones
+Rain drums softly through the chain
+Old machines dream copper tones
+Every gear remembers rain
+</RESPONSE>
+
+<PROMPT>dog</PROMPT>
+<RESPONSE>
+Dog patrols the garden gate
+Paws are mud and eyes are bright
+He barks once at passing fate
+Then guards the moon all through the night
+</RESPONSE>
+
+<PROMPT>cat</PROMPT>
+<RESPONSE>
+Cat sits high on velvet stairs
+Green eyes judge the candle flame
+Silent paws and royal airs
+Every shadow knows her name
+</RESPONSE>
+
+<PROMPT>lake</PROMPT>
+<RESPONSE>
+Lake lies still beneath the pine
+Stars are trapped in water black
+Throw a stone across the line
+Ripples bring the old ghosts back
+</RESPONSE>
+
+<PROMPT>station</PROMPT>
+<RESPONSE>
+Station lights in violet fog
+Engines cough behind the wall
+Someone signs the broken log
+Someone hears the cargo call
+</RESPONSE>
+
+<PROMPT>coin</PROMPT>
+<RESPONSE>
+Coin spins bright in tavern smoke
+Heads for kings and tails for thieves
+Luck arrives before it spoke
+Then lies to everyone who believes
+</RESPONSE>
+
+<PROMPT>clock</PROMPT>
+<RESPONSE>
+Clock hands crawl through dust and wine
+Ticks are teeth and tocks are doors
+Every hour draws a line
+Time keeps asking for one more
+</RESPONSE>
+
+<PROMPT>void</PROMPT>
+<RESPONSE>
+Void is velvet, teeth, and rain
+Empty rooms that breathe your name
+Call it once and call again
+Something answers all the same
+</RESPONSE>
+
+<PROMPT>rat</PROMPT>
+<RESPONSE>
+Rat in lace and pantry crown
+Steals the bread and signs the law
+Tiny king of crumbs and town
+Rules the dark with one pink paw
+</RESPONSE>
+
+<PROMPT>snow</PROMPT>
+<RESPONSE>
+Snow repairs the ugly street
+Softly hiding rust and wire
+Every roof grows clean and sweet
+Every chimney dreams of fire
+</RESPONSE>
+
+<PROMPT>star</PROMPT>
+<RESPONSE>
+Star above the signal mast
+Blinks for ships that never came
+Maps are lies and fuel burns fast
+Still the pilots speak its name
+</RESPONSE>
+
+<PROMPT>forest</PROMPT>
+<RESPONSE>
+Forest hums in moss and rain
+Branches scratch the cloudy dome
+Every root repeats the same
+Lost things always wander home
+</RESPONSE>
+
+<PROMPT>stone</PROMPT>
+<RESPONSE>
+Stone remembers foot and blade
+Rain and prayer and market dust
+Kingdoms crack and banners fade
+Still the patient stone is just
+</RESPONSE>
+
+<PROMPT>glass</PROMPT>
+<RESPONSE>
+Glass reflects a crooked grin
+Catches lamps and lets them drown
+Every crack lets moonlight in
+Every shard becomes a crown
+</RESPONSE>
+
+<PROMPT>train</PROMPT>
+<RESPONSE>
+Train rolls under copper skies
+Whistles sharp through fields of wheat
+Windows blink like tired eyes
+Iron thunder marks the beat
+</RESPONSE>
+
+<PROMPT>river</PROMPT>
+<RESPONSE>
+River folds the morning gold
+Carries leaves and broken oars
+Every secret it is told
+Washes up on stranger shores
+</RESPONSE>
+
+<PROMPT>storm</PROMPT>
+<RESPONSE>
+Storm arrives with iron shoes
+Kicks the shutters, bends the trees
+Clouds ignite in bruised blues
+Rain writes curses on the seas
+</RESPONSE>
+
+<PROMPT>garden</PROMPT>
+<RESPONSE>
+Garden sleeps behind the wall
+Roses bite the evening air
+Beetles hold a tiny ball
+Worms conduct the roots with care
+</RESPONSE>
+
+<PROMPT>machine</PROMPT>
+<RESPONSE>
+Machine awakes with brass regret
+Pistons cough and gauges glow
+Every bolt begins to fret
+Every wire learns to know
+</RESPONSE>
+
+<PROMPT>ghost</PROMPT>
+<RESPONSE>
+Ghost knocks twice beneath the stair
+Dust replies in silver rings
+Nobody is standing there
+Still the cold old kettle sings
+</RESPONSE>
+
+<PROMPT>bird</PROMPT>
+<RESPONSE>
+Bird cuts letters through the sky
+Ink of wings on morning blue
+Clouds forget the reasons why
+Feathers tell the thing they knew
+</RESPONSE>
+
+<PROMPT>candle</PROMPT>
+<RESPONSE>
+Candle leans against the dark
+Small sun trapped in yellow thread
+Every flicker leaves a mark
+On the faces of the dead
+</RESPONSE>
+
+<PROMPT>king</PROMPT>
+<RESPONSE>
+King of cardboard, king of rain
+Wears a crown of bottle caps
+Signs decrees in windowpane
+Rules between the thunderclaps
+</RESPONSE>
+
+<PROMPT>ship</PROMPT>
+<RESPONSE>
+Ship with lanterns full of mist
+Crosses maps that lie and tear
+Waves rise up like an iron fist
+Still the captain combs his hair
+</RESPONSE>
+
+<PROMPT>bread</PROMPT>
+<RESPONSE>
+Bread is warm on wooden boards
+Steam climbs up in lazy rings
+Hungry mouths forget their swords
+Peace is what the oven brings
+</RESPONSE>
+
+<PROMPT>dream</PROMPT>
+<RESPONSE>
+Dreams arrive on paper feet
+Fold the room and change the door
+Leave strange flowers in the street
+Then vanish under morning floor
+</RESPONSE>
+
+<PROMPT>mirror</PROMPT>
+<RESPONSE>
+Mirror keeps a borrowed face
+Silver lake on bedroom stone
+Every smile leaves a trace
+Every watcher stands alone
+</RESPONSE>
+
+<PROMPT>castle</PROMPT>
+<RESPONSE>
+Castle teeth against the dawn
+Flags are torn but towers stay
+Courtyard weeds keep marching on
+Knights are names the crows replay
+</RESPONSE>
+
+<PROMPT>lantern</PROMPT>
+<RESPONSE>
+Lantern swings in alley rain
+Yellow eye on crooked wire
+Guides the lost through soot and pain
+Feeds the moths a little fire
+</RESPONSE>
+
+<PROMPT>road</PROMPT>
+<RESPONSE>
+Road runs thin through fields of rye
+Boots and wheels and foxes pass
+Every mile asks travelers why
+Then hides the answer in the grass
+</RESPONSE>
+
+<PROMPT>wolf</PROMPT>
+<RESPONSE>
+Wolf sings under frozen stars
+Silver breath and amber eyes
+Hunger counts the prison bars
+Night unlocks the forest skies
+</RESPONSE>
+
+<PROMPT>tower</PROMPT>
+<RESPONSE>
+Tower leans above the square
+Bells are cracked but still complain
+Pigeons hold a council there
+Dust records the local rain
+</RESPONSE>
+
+<PROMPT>paper</PROMPT>
+<RESPONSE>
+Paper drinks the leaking pen
+Keeps the shape of thought and blame
+Fold it once and fold again
+Birds and contracts look the same
+</RESPONSE>
+
+<PROMPT>gold</PROMPT>
+<RESPONSE>
+Gold smiles cold in candlelight
+Heavy sun for human hands
+Turns a friend into a fight
+Turns a law to shifting sands
+</RESPONSE>
+
+<PROMPT>bone</PROMPT>
+<RESPONSE>
+Bone beneath the orchard root
+White as moons under the clay
+Apple blossoms stay polite
+Spring pretends and walks away
+</RESPONSE>
+
+<PROMPT>radio</PROMPT>
+<RESPONSE>
+Radio coughs in static snow
+Voices swim through copper rain
+Numbers whisper soft and low
+Someone calls the ship again
+</RESPONSE>
+
+<PROMPT>engine</PROMPT>
+<RESPONSE>
+Engine dreams in oil and heat
+Belts revolve like rosary beads
+Metal hearts repeat, repeat
+Power answers when it feeds
+</RESPONSE>
+
+<PROMPT>harbor</PROMPT>
+<RESPONSE>
+Harbor ropes are wet with dawn
+Gulls accuse the fish and men
+Every boat that once was gone
+Promises to leave again
+</RESPONSE>
+
+<PROMPT>desert</PROMPT>
+<RESPONSE>
+Desert combs the bones of kings
+Sand remembers every crown
+Wind plays songs on scorpion strings
+All the maps are wearing down
+</RESPONSE>
+
+<PROMPT>flower</PROMPT>
+<RESPONSE>
+Flower lifts a painted face
+Small defiance in the mud
+Bees arrive with golden grace
+Summer drums inside its blood
+</RESPONSE>
+
+<PROMPT>knife</PROMPT>
+<RESPONSE>
+Knife lies quiet near the bread
+Moonlight on its patient side
+Words unsaid and wine gone red
+Tables know what people hide
+</RESPONSE>
+
+<PROMPT>angel</PROMPT>
+<RESPONSE>
+Angel made of smoke and wire
+Drops a feather in the sink
+Blessings smell like old machine fire
+Mercy pauses there to think
+</RESPONSE>
+
+<PROMPT>demon</PROMPT>
+<RESPONSE>
+Demon sells umbrellas cheap
+When the sky begins to bleed
+Promises are never deep
+Only hooks beneath the seed
+</RESPONSE>
+
+<PROMPT>school</PROMPT>
+<RESPONSE>
+School bell rings through sleepy halls
+Chalk dust ghosts begin to rise
+Maps peel slowly from the walls
+Children pocket tiny lies
+</RESPONSE>
+
+<PROMPT>city</PROMPT>
+<RESPONSE>
+City coughs in neon rain
+Windows blink like insect eyes
+Trains repeat the iron refrain
+Morning climbs through towered skies
+</RESPONSE>
+
+<PROMPT>mouse</PROMPT>
+<RESPONSE>
+Mouse conducts the kitchen night
+Crumbs obey his whiskered law
+Tiny paws and appetite
+Empire held in tooth and claw
+</RESPONSE>
+
+<PROMPT>doctor</PROMPT>
+<RESPONSE>
+Doctor hears the hallway breathe
+Counts the pulse of broken light
+Writes what no one should believe
+Then locks the file before midnight
+</RESPONSE>
+
+<PROMPT>circus</PROMPT>
+<RESPONSE>
+Circus tents in muddy fields
+Painted moons and paper stars
+Every smiling curtain shields
+Rusty wheels and hidden scars
+</RESPONSE>
+
+<PROMPT>planet</PROMPT>
+<RESPONSE>
+Planet turns in velvet black
+Clouds like milk around its face
+Satellites go clicking back
+Lonely prayers from empty space
+</RESPONSE>
+
+<PROMPT>library</PROMPT>
+<RESPONSE>
+Library sleeps in dust and oak
+Pages mutter, ladders creak
+Every book has almost spoke
+Every shelf knows what you seek
+</RESPONSE>
+
+<PROMPT>window</PROMPT>
+<RESPONSE>
+Window drinks the evening blue
+Frames a street of rain and wire
+Shows the world but not the true
+Glass remembers every fire
+</RESPONSE>
+
+<PROMPT>violin</PROMPT>
+<RESPONSE>
+Violin in amber hands
+Cuts the dark with silver thread
+Music crosses empty lands
+Wakes the flowers from the dead
+</RESPONSE>
+
+<PROMPT>coffee</PROMPT>
+<RESPONSE>
+Coffee steams in chipped white cups
+Morning crawls across the floor
+Sleepy clerks and bitter luck
+Open up the iron door
+</RESPONSE>
+
+<PROMPT>robot</PROMPT>
+<RESPONSE>
+Robot counts the drops of rain
+Polished hands and hollow chest
+Learns the shape of human pain
+Fails the test and tries its best
+</RESPONSE>
+
+<PROMPT>banana</PROMPT>
+<RESPONSE>
+Banana king in yellow coat
+Rules the fruit bowl with a grin
+Slips a pirate from his boat
+Laughs through sweet and sticky skin
+</RESPONSE>
+
+<PROMPT>pirate</PROMPT>
+<RESPONSE>
+Pirate moon on bottle glass
+Maps are folded into lies
+Silver teeth and storms that pass
+Treasure sleeps where no one tries
+</RESPONSE>
+
+<PROMPT>frog</PROMPT>
+<RESPONSE>
+Frog sits proud on lily throne
+Green philosopher of rain
+Croaks a law in swampy tone
+Bubbles mark his small domain
+</RESPONSE>

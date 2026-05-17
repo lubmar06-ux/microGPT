@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\configs",
+    "\\include",
+    "\\include\\microgpt",
+    "\\out",
+    "\\src"
+  ],
+  "SelectedNode": "\\include\\microgpt\\layers.hpp",
+  "PreviewInSolutionExplorer": false
+}

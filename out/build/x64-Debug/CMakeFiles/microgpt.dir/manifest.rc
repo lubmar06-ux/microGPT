@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Users/Mi/проект/MicroGPT_V4/MicroGPT_V4/out/build/x64-Debug/CMakeFiles/microgpt.dir/embed.manifest"

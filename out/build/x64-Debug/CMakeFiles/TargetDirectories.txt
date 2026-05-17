@@ -1,0 +1,3 @@
+C:/Users/Mi/проект/MicroGPT_V4/MicroGPT_V4/out/build/x64-Debug/CMakeFiles/microgpt.dir
+C:/Users/Mi/проект/MicroGPT_V4/MicroGPT_V4/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Mi/проект/MicroGPT_V4/MicroGPT_V4/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

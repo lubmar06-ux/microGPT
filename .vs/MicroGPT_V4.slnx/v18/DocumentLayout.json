@@ -1,0 +1,305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\layers.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\microgpt\\layers.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\configs\\readable_goblin.cfg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:configs\\readable_goblin.cfg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\train.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\train.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\layers.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\layers.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\parameter.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\microgpt\\parameter.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\parameter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\parameter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\serialization.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\serialization.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\config.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\config.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\train.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\microgpt\\train.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\model.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\microgpt\\model.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\config.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:include\\microgpt\\config.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\configs\\default_experiment.cfg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:configs\\default_experiment.cfg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake||{B1CAA5B0-FEB1-4350-8AB9-F895876842F2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "train.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\train.cpp",
+              "RelativeDocumentMoniker": "src\\train.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\train.cpp",
+              "RelativeToolTip": "src\\train.cpp",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAiwLUBAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T15:24:58.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "parameter.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\parameter.cpp",
+              "RelativeDocumentMoniker": "src\\parameter.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\parameter.cpp",
+              "RelativeToolTip": "src\\parameter.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T15:23:52.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "serialization.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\serialization.cpp",
+              "RelativeDocumentMoniker": "src\\serialization.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\serialization.cpp",
+              "RelativeToolTip": "src\\serialization.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T13:41:47.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "model.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\model.cpp",
+              "RelativeDocumentMoniker": "src\\model.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\model.cpp",
+              "RelativeToolTip": "src\\model.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAKsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T13:18:45.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T13:16:29.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "layers.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\layers.cpp",
+              "RelativeDocumentMoniker": "src\\layers.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\layers.cpp",
+              "RelativeToolTip": "src\\layers.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAADwv6MBAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T12:00:15.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "readable_goblin.cfg",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\configs\\readable_goblin.cfg",
+              "RelativeDocumentMoniker": "configs\\readable_goblin.cfg",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\configs\\readable_goblin.cfg",
+              "RelativeToolTip": "configs\\readable_goblin.cfg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-16T11:59:17.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "parameter.hpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\parameter.hpp",
+              "RelativeDocumentMoniker": "include\\microgpt\\parameter.hpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\parameter.hpp",
+              "RelativeToolTip": "include\\microgpt\\parameter.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-15T21:40:01.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "layers.hpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\layers.hpp",
+              "RelativeDocumentMoniker": "include\\microgpt\\layers.hpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\layers.hpp",
+              "RelativeToolTip": "include\\microgpt\\layers.hpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-15T21:15:09.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "config.cpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\config.cpp",
+              "RelativeDocumentMoniker": "src\\config.cpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\src\\config.cpp",
+              "RelativeToolTip": "src\\config.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-16T11:42:19.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "train.hpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\train.hpp",
+              "RelativeDocumentMoniker": "include\\microgpt\\train.hpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\train.hpp",
+              "RelativeToolTip": "include\\microgpt\\train.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-16T13:39:39.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "config.hpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\config.hpp",
+              "RelativeDocumentMoniker": "include\\microgpt\\config.hpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\config.hpp",
+              "RelativeToolTip": "include\\microgpt\\config.hpp",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-16T13:12:49.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAADACAAAAAAAAAAApwEACAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-16T11:28:14.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "model.hpp",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\model.hpp",
+              "RelativeDocumentMoniker": "include\\microgpt\\model.hpp",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\include\\microgpt\\model.hpp",
+              "RelativeToolTip": "include\\microgpt\\model.hpp",
+              "ViewState": "AgIAADkAAAAAAAAAAADwv14AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-15T21:55:24.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "default_experiment.cfg",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\configs\\default_experiment.cfg",
+              "RelativeDocumentMoniker": "configs\\default_experiment.cfg",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\configs\\default_experiment.cfg",
+              "RelativeToolTip": "configs\\default_experiment.cfg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-15T22:10:55.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "C:\\Users\\Mi\\\u043F\u0440\u043E\u0435\u043A\u0442\\MicroGPT_V4\\MicroGPT_V4\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-15T19:42:32.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake",
+              "DocumentMoniker": "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake",
+              "ToolTip": "\u0421\u0442\u0440\u0430\u043D\u0438\u0446\u044B \u043E\u0431\u0437\u043E\u0440\u0430 CMake",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-15T19:42:23.812Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

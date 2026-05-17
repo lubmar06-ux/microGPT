@@ -1,0 +1,14 @@
+# ninja log v7
+17	3632	8005773715091102	build.ninja	c74f8af4e974d7bc
+17	3632	8005773715007792	C:/Users/Mi/проект/MicroGPT_V4/MicroGPT_V4/out/build/x64-Debug/cmake_install.cmake	c74f8af4e974d7bc
+55	3287	8005773709334863	CMakeFiles/microgpt.dir/src/config.cpp.obj	7366073b365aa893
+66	3389	8005773709439890	CMakeFiles/microgpt.dir/src/tensor.cpp.obj	c6744bda40158cd9
+61	3433	8005773709390133	CMakeFiles/microgpt.dir/src/tokenizer.cpp.obj	5f75e258dadd20a
+104	3512	8005773709825113	CMakeFiles/microgpt.dir/src/opencl_backend.cpp.obj	6103d876b5ac179f
+86	3736	8005773709638000	CMakeFiles/microgpt.dir/src/model.cpp.obj	8f8006201c0af4d1
+71	3768	8005773709490838	CMakeFiles/microgpt.dir/src/parameter.cpp.obj	9c6ba64490e864b2
+76	3839	8005773709540894	CMakeFiles/microgpt.dir/src/layers.cpp.obj	ed115053c032ba55
+50	4059	8005773709274719	CMakeFiles/microgpt.dir/src/main.cpp.obj	d1dd9b49140b6408
+98	4149	8005773709762995	CMakeFiles/microgpt.dir/src/serialization.cpp.obj	249e0851371f2ab2
+92	4355	8005773709694539	CMakeFiles/microgpt.dir/src/train.cpp.obj	5bd381e8fff7e48e
+4355	4730	8005773752333630	microgpt.exe	baa8b0e5e25b0d59
